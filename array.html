@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let fruits = ['apple', 'bnana', 'mango']
+        console.log(fruits)
+        let arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 0]
+        let maping = arr.map(yield => yield * 3)
+        console.log(maping)
+        filterstep = arr.filter(x => x > 3)
+        console.log(filterstep)
+        let reducing=arr.reduce((a,b)=>a+b,0)
+        console.log(reducing);
+        arr.push(34)
+        arr.pop()
+        arr.unshift(100)
+        arr.shift()
+        console.log(arr)
+
+        // // 
+        console.log(arr.find(x => x < 10));
+        console.log(arr.includes(3));
+        console.log(arr.indexOf(7));
+
+
+
+    </script>
+</body>
+
+</html>
